@@ -1,0 +1,21 @@
+{
+  "project_id": 1789363,
+  "version": "1.1.12",
+  "filename": "tnkprogression-1.1.12-neoforge-1.21.1.jar",
+  "sha256": "8c0067ef3e1accb32d290c3889931861f3348d0288b186e478485c90b50fefe5",
+  "changelog_sha256": "08197639006215ae963e83348e1b66a415a350e3283d3bd5d81f6e16fd893af1",
+  "game_versions": [
+    "1.21.1",
+    "NeoForge",
+    "Client",
+    "Server"
+  ],
+  "transport_parts": [
+    "artifact.jar.part01",
+    "artifact.jar.part02",
+    "artifact.jar.part03",
+    "artifact.jar.part04",
+    "artifact.jar.part05"
+  ],
+  "publication_attempt": 1
+}
